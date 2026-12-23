@@ -15,5 +15,10 @@ The project illustrates how structured analysis and documented methods can suppo
 ## Limitations
 Recommendations are illustrative rather than measured implementation outcomes.
 
-## Project materials
-Supporting coursework and analysis files are being prepared for publication separately.
+## Project files
+
+- [CRM Report](CRM_Report.docx)
+- [METHODOLOGY](METHODOLOGY.md)
+- [Multidisciplinary Team Poster](Multidisciplinary_Team_Poster.pdf)
+
+Open the linked files to explore the supporting coursework and analysis. Download Office workbooks and presentations for their full functionality.
